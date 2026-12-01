@@ -58,7 +58,7 @@ classes: home-page
 <section class="home-section honors-contact">
   <div class="honors-panel">
     <div class="section-heading"><span class="section-heading__index">04</span><div><p class="section-heading__kicker">Recognition</p><h2>Honors <span>荣誉</span></h2></div></div>
-    <ul class="honors-list"><li><span>2025</span>博士生国家奖学金 · 同济大学</li><li><span>2022</span>云南省优秀硕士毕业生</li><li><span>2022</span>云南省优秀硕士学位论文</li><li><span>2021</span>硕士生国家奖学金 · 西南林业大学</li></ul>
+    <ul class="honors-list"><li><span>2026</span>同济大学比亚迪奖励金（学院1名）</li><li><span>2026</span>同济大学优秀学生标兵（学院1名）</li><li><span>2025</span>博士生国家奖学金 · 同济大学</li><li><span>2022</span>云南省优秀硕士毕业生</li><li><span>2022</span>云南省优秀硕士学位论文</li><li><span>2021</span>硕士生国家奖学金 · 西南林业大学</li></ul>
     <a href="/cv/" class="text-link">View complete CV <span aria-hidden="true">→</span></a>
   </div>
   <aside class="contact-panel">

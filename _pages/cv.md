@@ -33,6 +33,17 @@ author_profile: true
 
 ---
 
+## Honors 荣誉
+
+* **2026**, 同济大学比亚迪奖励金（学院1名）
+* **2026**, 同济大学优秀学生标兵（学院1名）
+* **2025**, 博士生国家奖学金 · 同济大学
+* **2022**, 云南省优秀硕士毕业生
+* **2022**, 云南省优秀硕士学位论文
+* **2021**, 硕士生国家奖学金 · 西南林业大学
+
+---
+
 ## Funding
 
 * **Participant**, 云南省教育厅科学研究基金研究生类项目 Scientific Research Fund of the Education Department of Yunnan Province (Graduate Program), 2020-2022
