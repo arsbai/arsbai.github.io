@@ -9,7 +9,6 @@ author_profile: true
 
 * **Ph.D. in Landscape Architecture**, CAUP of Tongji University, 2027 (expected)
 * **M.S. in Landscape Architecture**, Southwest Forestry University, 2022
-* **B.S. in Landscape Gardening**, JiLin Agricultural Science and Technology University, 2019
 
 ---
 
